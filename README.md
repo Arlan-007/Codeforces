@@ -1,26 +1,29 @@
 # Competitive Programming Solutions
 
-This repository contains my solutions to competitive programming problems from contests and independent practice. I use it to keep my work organized, revisit problems, and track my progress over time.
-
-I participate in contests on platforms such as Codeforces and AtCoder. The repository also includes solutions from other contests and practice events.
+My archive of solutions from Codeforces, AtCoder, and other contests. It includes live and virtual contest submissions, independent practice, and alternate implementations.
 
 ## Profiles
 
-- [Codeforces — Arlan007](https://codeforces.com/profile/Arlan007)
-- [AtCoder — Arlan007](https://atcoder.jp/users/Arlan007)
+- [Codeforces · Arlan007](https://codeforces.com/profile/Arlan007)
+- [AtCoder · Arlan007](https://atcoder.jp/users/Arlan007)
 
-## Repository structure
+## Repository layout
 
-### `Contest/`
-
-Solutions are grouped by their original contest or event. Each folder can include solutions from live contests, virtual contests, and independent practice.
+- [Contest/](Contest/) groups solutions by their original contest or event. When a Codeforces round has both Div. 1 and Div. 2, they share a folder labeled `Div. 1 & Div. 2`. Some filenames omit punctuation for Windows compatibility.
+- [HACK/](HACK/) contains test generators and inputs used to check solutions.
+- The repository root contains templates, utilities, and standalone experiments.
 
 ## Languages
 
-- **C++** — one of my main languages for competitive programming.
-- **Rust** — another language I regularly use for solutions.
-- **Go** — a newer addition that I want to use more as I continue practicing.
+C/C++, Rust, Python, Go.
 
-## About the solutions
+## Run a solution
 
-Each file is a standalone solution to a problem. The code is kept as part of my personal learning and practice archive, so approaches and coding style may vary between solutions. I may return to problems later to review or improve my understanding.
+Compile each C++ solution separately. For example, from the repository root, use a compiler with C++23 support.
+
+```sh
+c++ -std=c++23 -O2 'Contest/Codeforces Round 1112 (Div. 1 & Div. 2)/Rank Subsequence.cpp' -o rank-subsequence
+./rank-subsequence < input.txt
+```
+
+Use the problem statement's input format. Some archived files are drafts or alternate attempts. For other languages, run or compile the individual file with its language toolchain.
